@@ -1,0 +1,20 @@
+[package]
+name = "labd"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+labd-core = { path = "../../crates/labd-core" }
+labd-act-store = { path = "../../crates/labd-act-store" }
+labd-engine-bridge = { path = "../../crates/labd-engine-bridge" }
+labd-constitutional-bridge = { path = "../../crates/labd-constitutional-bridge" }
+labd-ruler = { path = "../../crates/labd-ruler" }
+labd-projections = { path = "../../crates/labd-projections" }
+labd-dispatch = { path = "../../crates/labd-dispatch" }
+labd-workers = { path = "../../crates/labd-workers" }
+labd-api = { path = "../../crates/labd-api" }

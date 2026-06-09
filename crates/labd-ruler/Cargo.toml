@@ -1,0 +1,14 @@
+[package]
+name = "labd-ruler"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+labd-core = { path = "../labd-core" }
+labd-act-store = { path = "../labd-act-store" }
+labd-engine-bridge = { path = "../labd-engine-bridge" }

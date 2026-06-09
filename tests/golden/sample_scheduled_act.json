@@ -1,0 +1,15 @@
+{
+  "who": "santo-andre.lab",
+  "did": "verify",
+  "this": {
+    "target": "local_backup_status"
+  },
+  "when": "2026-06-10T10:00:00+01:00",
+  "confirmed_by": {
+    "required": "receipt:backup_probe"
+  },
+  "if_ok": "close_backup_receipt",
+  "if_doubt": "preserve_backup_uncertainty",
+  "if_not": "open_backup_failure_path",
+  "status": "scheduled"
+}

@@ -1,0 +1,31 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/labd-core",
+  "crates/labd-act-store",
+  "crates/labd-engine-bridge",
+  "crates/labd-constitutional-bridge",
+  "crates/labd-ruler",
+  "crates/labd-projections",
+  "crates/labd-dispatch",
+  "crates/labd-workers",
+  "crates/labd-api",
+  "crates/labd-cli",
+  "crates/labd-conformance",
+  "apps/labd"
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "UNLICENSED"
+publish = false
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+todo = "deny"
+dbg_macro = "deny"
